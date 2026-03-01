@@ -1,0 +1,27 @@
+{
+    "phishing_emails": [
+        {
+            "subject": "URGENT: Verify your Campus Login Details",
+            "body": "Your campus student account has been temporarily suspended due to suspicious activity. Please click here to verify your identity and restore access immediately: http://bit.ly/campus-login-secure. Failure to do so within 24 hours will result in permanent deletion. Regards, IT Helpdesk."
+        },
+        {
+            "subject": "Invoice Paid: Your recent tuition transaction",
+            "body": "Please find attached the receipt for your recent $1,450.00 tuition payment. If this was not you, update your payment details at http://secure-payment-update.ngrok.io/invoice/1923"
+        }
+    ],
+    "benign_emails": [
+        {
+            "subject": "Reminder: Study Group tomorrow at 4 PM",
+            "body": "Hey everyone, just a quick reminder that our biology study group is meeting at the library cafe tomorrow at 4 PM. See you there!"
+        },
+        {
+            "subject": "Syllabus Update - Intro to Computer Science",
+            "body": "Class, I've uploaded the revised syllabus to the official university portal. Please review the changes regarding the midterm dates. Professor Smith."
+        }
+    ],
+    "malicious_urls": [
+        "http://bit.ly/student-deals-89",
+        "http://login-secure-campus.ngrok.io",
+        "http://tinyurl.com/free-textbooks-pdf"
+    ]
+}

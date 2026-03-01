@@ -1,0 +1,20 @@
+{
+    "manifest_version": 3,
+    "name": "GuardianAI",
+    "version": "1.0",
+    "description": "Explainable AI Security Copilot for Students",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "GuardianAI Security Copilot"
+    }
+}
